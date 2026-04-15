@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/arshinmrelju/Navodaya-Library/main/public/favicon.svg" align="right" width="100" alt="Navodhayam Logo" />
+
 # Member Portal Guide 📱
 
 The **Navodhayam Library Member Portal** is a mobile-first, Progressive Web App (PWA) designed to provide an app-like experience directly from the mobile browser. It is optimized for low-end devices and slow connections in rural areas.
